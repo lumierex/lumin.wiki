@@ -26,3 +26,7 @@ function initMixin(Vue) {
 initMixin(Vue)
 new Vue({el: '#app'})
 ```
+
+# initGlobal API 
+> src/core/index.js
+主要为Vue添加一些全局API
